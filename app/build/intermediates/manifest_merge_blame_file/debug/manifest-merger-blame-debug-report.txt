@@ -1,0 +1,100 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.sandrio.gridviewcardview5"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+8-->C:\Users\Advan\AndroidStudioProjects\GridViewCardView5\app\src\main\AndroidManifest.xml
+9        android:targetSdkVersion="32" />
+9-->C:\Users\Advan\AndroidStudioProjects\GridViewCardView5\app\src\main\AndroidManifest.xml
+10
+11    <application
+11-->C:\Users\Advan\AndroidStudioProjects\GridViewCardView5\app\src\main\AndroidManifest.xml:5:5-36:19
+12        android:allowBackup="true"
+12-->C:\Users\Advan\AndroidStudioProjects\GridViewCardView5\app\src\main\AndroidManifest.xml:6:9-35
+13        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+13-->[androidx.core:core:1.7.0] C:\Users\Advan\.gradle\caches\transforms-3\c61287263f7ce0bc369b924eb1beec7d\transformed\core-1.7.0\AndroidManifest.xml:24:18-86
+14        android:debuggable="true"
+15        android:icon="@drawable/ic_flower"
+15-->C:\Users\Advan\AndroidStudioProjects\GridViewCardView5\app\src\main\AndroidManifest.xml:7:9-43
+16        android:label="@string/app_name"
+16-->C:\Users\Advan\AndroidStudioProjects\GridViewCardView5\app\src\main\AndroidManifest.xml:8:9-41
+17        android:supportsRtl="true"
+17-->C:\Users\Advan\AndroidStudioProjects\GridViewCardView5\app\src\main\AndroidManifest.xml:9:9-35
+18        android:testOnly="true"
+19        android:theme="@style/Theme.GridViewCardView5" >
+19-->C:\Users\Advan\AndroidStudioProjects\GridViewCardView5\app\src\main\AndroidManifest.xml:10:9-55
+20        <activity
+20-->C:\Users\Advan\AndroidStudioProjects\GridViewCardView5\app\src\main\AndroidManifest.xml:12:9-19:20
+21            android:name="com.sandrio.gridviewcardview5.MainActivity"
+21-->C:\Users\Advan\AndroidStudioProjects\GridViewCardView5\app\src\main\AndroidManifest.xml:13:13-41
+22            android:exported="true" >
+22-->C:\Users\Advan\AndroidStudioProjects\GridViewCardView5\app\src\main\AndroidManifest.xml:14:13-36
+23            <intent-filter>
+23-->C:\Users\Advan\AndroidStudioProjects\GridViewCardView5\app\src\main\AndroidManifest.xml:15:13-18:29
+24                <action android:name="android.intent.action.MAIN" />
+24-->C:\Users\Advan\AndroidStudioProjects\GridViewCardView5\app\src\main\AndroidManifest.xml:16:17-69
+24-->C:\Users\Advan\AndroidStudioProjects\GridViewCardView5\app\src\main\AndroidManifest.xml:16:25-66
+25
+26                <category android:name="android.intent.category.LAUNCHER" />
+26-->C:\Users\Advan\AndroidStudioProjects\GridViewCardView5\app\src\main\AndroidManifest.xml:17:17-77
+26-->C:\Users\Advan\AndroidStudioProjects\GridViewCardView5\app\src\main\AndroidManifest.xml:17:27-74
+27            </intent-filter>
+28        </activity>
+29        <activity
+29-->C:\Users\Advan\AndroidStudioProjects\GridViewCardView5\app\src\main\AndroidManifest.xml:21:9-23:58
+30            android:name="com.sandrio.gridviewcardview5.GajiPegawaiBudi"
+30-->C:\Users\Advan\AndroidStudioProjects\GridViewCardView5\app\src\main\AndroidManifest.xml:22:13-44
+31            android:parentActivityName="com.sandrio.gridviewcardview5.MainActivity" />
+31-->C:\Users\Advan\AndroidStudioProjects\GridViewCardView5\app\src\main\AndroidManifest.xml:23:13-55
+32        <activity
+32-->C:\Users\Advan\AndroidStudioProjects\GridViewCardView5\app\src\main\AndroidManifest.xml:24:9-26:58
+33            android:name="com.sandrio.gridviewcardview5.NilaiActivity"
+33-->C:\Users\Advan\AndroidStudioProjects\GridViewCardView5\app\src\main\AndroidManifest.xml:25:13-42
+34            android:parentActivityName="com.sandrio.gridviewcardview5.MainActivity" />
+34-->C:\Users\Advan\AndroidStudioProjects\GridViewCardView5\app\src\main\AndroidManifest.xml:26:13-55
+35        <activity
+35-->C:\Users\Advan\AndroidStudioProjects\GridViewCardView5\app\src\main\AndroidManifest.xml:27:9-29:58
+36            android:name="com.sandrio.gridviewcardview5.PetunjukAplikasi"
+36-->C:\Users\Advan\AndroidStudioProjects\GridViewCardView5\app\src\main\AndroidManifest.xml:28:13-45
+37            android:parentActivityName="com.sandrio.gridviewcardview5.MainActivity" />
+37-->C:\Users\Advan\AndroidStudioProjects\GridViewCardView5\app\src\main\AndroidManifest.xml:29:13-55
+38        <activity
+38-->C:\Users\Advan\AndroidStudioProjects\GridViewCardView5\app\src\main\AndroidManifest.xml:30:9-32:58
+39            android:name="com.sandrio.gridviewcardview5.ProfilPegawai"
+39-->C:\Users\Advan\AndroidStudioProjects\GridViewCardView5\app\src\main\AndroidManifest.xml:31:13-42
+40            android:parentActivityName="com.sandrio.gridviewcardview5.MainActivity" />
+40-->C:\Users\Advan\AndroidStudioProjects\GridViewCardView5\app\src\main\AndroidManifest.xml:32:13-55
+41        <activity
+41-->C:\Users\Advan\AndroidStudioProjects\GridViewCardView5\app\src\main\AndroidManifest.xml:33:9-35:59
+42            android:name="com.sandrio.gridviewcardview5.ProfilPegawaiKirim"
+42-->C:\Users\Advan\AndroidStudioProjects\GridViewCardView5\app\src\main\AndroidManifest.xml:34:13-47
+43            android:parentActivityName="com.sandrio.gridviewcardview5.ProfilPegawai" />
+43-->C:\Users\Advan\AndroidStudioProjects\GridViewCardView5\app\src\main\AndroidManifest.xml:35:13-56
+44
+45        <provider
+45-->[androidx.emoji2:emoji2:1.0.0] C:\Users\Advan\.gradle\caches\transforms-3\0db2a54fe3e61853a6995181bdd477b5\transformed\emoji2-1.0.0\AndroidManifest.xml:26:9-34:20
+46            android:name="androidx.startup.InitializationProvider"
+46-->[androidx.emoji2:emoji2:1.0.0] C:\Users\Advan\.gradle\caches\transforms-3\0db2a54fe3e61853a6995181bdd477b5\transformed\emoji2-1.0.0\AndroidManifest.xml:27:13-67
+47            android:authorities="com.sandrio.gridviewcardview5.androidx-startup"
+47-->[androidx.emoji2:emoji2:1.0.0] C:\Users\Advan\.gradle\caches\transforms-3\0db2a54fe3e61853a6995181bdd477b5\transformed\emoji2-1.0.0\AndroidManifest.xml:28:13-68
+48            android:exported="false" >
+48-->[androidx.emoji2:emoji2:1.0.0] C:\Users\Advan\.gradle\caches\transforms-3\0db2a54fe3e61853a6995181bdd477b5\transformed\emoji2-1.0.0\AndroidManifest.xml:29:13-37
+49            <meta-data
+49-->[androidx.emoji2:emoji2:1.0.0] C:\Users\Advan\.gradle\caches\transforms-3\0db2a54fe3e61853a6995181bdd477b5\transformed\emoji2-1.0.0\AndroidManifest.xml:31:13-33:52
+50                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+50-->[androidx.emoji2:emoji2:1.0.0] C:\Users\Advan\.gradle\caches\transforms-3\0db2a54fe3e61853a6995181bdd477b5\transformed\emoji2-1.0.0\AndroidManifest.xml:32:17-75
+51                android:value="androidx.startup" />
+51-->[androidx.emoji2:emoji2:1.0.0] C:\Users\Advan\.gradle\caches\transforms-3\0db2a54fe3e61853a6995181bdd477b5\transformed\emoji2-1.0.0\AndroidManifest.xml:33:17-49
+52            <meta-data
+52-->[androidx.lifecycle:lifecycle-process:2.4.0] C:\Users\Advan\.gradle\caches\transforms-3\429d62d1c4cfac9c73f86410faad713f\transformed\lifecycle-process-2.4.0\AndroidManifest.xml:31:13-33:52
+53                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+53-->[androidx.lifecycle:lifecycle-process:2.4.0] C:\Users\Advan\.gradle\caches\transforms-3\429d62d1c4cfac9c73f86410faad713f\transformed\lifecycle-process-2.4.0\AndroidManifest.xml:32:17-78
+54                android:value="androidx.startup" />
+54-->[androidx.lifecycle:lifecycle-process:2.4.0] C:\Users\Advan\.gradle\caches\transforms-3\429d62d1c4cfac9c73f86410faad713f\transformed\lifecycle-process-2.4.0\AndroidManifest.xml:33:17-49
+55        </provider>
+56    </application>
+57
+58</manifest>

@@ -1,0 +1,62 @@
+[
+    {
+        "merged": "com.sandrio.gridviewcardview5.app-merged_res-25:/layout_activity_petunjuk_aplikasi.xml.flat",
+        "source": "com.sandrio.gridviewcardview5.app-main-27:/layout/activity_petunjuk_aplikasi.xml"
+    },
+    {
+        "merged": "com.sandrio.gridviewcardview5.app-merged_res-25:/drawable_ic_flower.xml.flat",
+        "source": "com.sandrio.gridviewcardview5.app-main-27:/drawable/ic_flower.xml"
+    },
+    {
+        "merged": "com.sandrio.gridviewcardview5.app-merged_res-25:/drawable_ic_person.xml.flat",
+        "source": "com.sandrio.gridviewcardview5.app-main-27:/drawable/ic_person.xml"
+    },
+    {
+        "merged": "com.sandrio.gridviewcardview5.app-merged_res-25:/layout_activity_main.xml.flat",
+        "source": "com.sandrio.gridviewcardview5.app-main-27:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.sandrio.gridviewcardview5.app-merged_res-25:/layout_activity_nilai.xml.flat",
+        "source": "com.sandrio.gridviewcardview5.app-main-27:/layout/activity_nilai.xml"
+    },
+    {
+        "merged": "com.sandrio.gridviewcardview5.app-merged_res-25:/layout_item_menu.xml.flat",
+        "source": "com.sandrio.gridviewcardview5.app-main-27:/layout/item_menu.xml"
+    },
+    {
+        "merged": "com.sandrio.gridviewcardview5.app-merged_res-25:/drawable_ic_home.xml.flat",
+        "source": "com.sandrio.gridviewcardview5.app-main-27:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "com.sandrio.gridviewcardview5.app-merged_res-25:/drawable_ic_logo.xml.flat",
+        "source": "com.sandrio.gridviewcardview5.app-main-27:/drawable/ic_logo.xml"
+    },
+    {
+        "merged": "com.sandrio.gridviewcardview5.app-merged_res-25:/layout_activity_gaji_pegawai_budi.xml.flat",
+        "source": "com.sandrio.gridviewcardview5.app-main-27:/layout/activity_gaji_pegawai_budi.xml"
+    },
+    {
+        "merged": "com.sandrio.gridviewcardview5.app-merged_res-25:/layout_activity_profil_pegawai.xml.flat",
+        "source": "com.sandrio.gridviewcardview5.app-main-27:/layout/activity_profil_pegawai.xml"
+    },
+    {
+        "merged": "com.sandrio.gridviewcardview5.app-merged_res-25:/drawable_ic_party.xml.flat",
+        "source": "com.sandrio.gridviewcardview5.app-main-27:/drawable/ic_party.xml"
+    },
+    {
+        "merged": "com.sandrio.gridviewcardview5.app-merged_res-25:/drawable_ic_umbrella.xml.flat",
+        "source": "com.sandrio.gridviewcardview5.app-main-27:/drawable/ic_umbrella.xml"
+    },
+    {
+        "merged": "com.sandrio.gridviewcardview5.app-merged_res-25:/drawable_ic_form_person.xml.flat",
+        "source": "com.sandrio.gridviewcardview5.app-main-27:/drawable/ic_form_person.xml"
+    },
+    {
+        "merged": "com.sandrio.gridviewcardview5.app-merged_res-25:/layout_activity_profil_pegawai_kirim.xml.flat",
+        "source": "com.sandrio.gridviewcardview5.app-main-27:/layout/activity_profil_pegawai_kirim.xml"
+    },
+    {
+        "merged": "com.sandrio.gridviewcardview5.app-merged_res-25:/drawable_ic_form_mail.xml.flat",
+        "source": "com.sandrio.gridviewcardview5.app-main-27:/drawable/ic_form_mail.xml"
+    }
+]
